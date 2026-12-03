@@ -93,6 +93,109 @@
 <!-- Photo Gallery -->
 <section class="section">
 
+<section class="portrait-feature">
+    <div class="portrait-feature-image">
+        <img
+            src="images/YOUR-PORTRAIT.jpg"
+            alt="Portrait photography by IM Visuals in southeastern Wisconsin"
+        >
+    </div>
+
+    <div class="portrait-feature-content">
+        <p class="portrait-eyebrow">IM VISUALS / PORTRAITS</p>
+
+        <h2>This Is My Work</h2>
+
+        <p class="portrait-description">
+            Natural portraits focused on personality,
+            expression, and capturing meaningful moments.
+        </p>
+
+        <p class="portrait-price">$50 – $250</p>
+
+        <a href="../contact.html" class="portrait-contact-button">
+            Contact for More
+        </a>
+    </div>
+</section>
+
+<style>
+.portrait-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 30px;
+    color: #ffffff;
+}
+
+.portrait-feature-image img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    display: block;
+}
+
+.portrait-feature-content {
+    text-align: left;
+}
+
+.portrait-eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #999;
+}
+
+.portrait-feature-content h2 {
+    font-size: clamp(32px, 5vw, 54px);
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.portrait-description {
+    color: #b5b5b5;
+    line-height: 1.8;
+    font-size: 15px;
+    max-width: 400px;
+}
+
+.portrait-price {
+    font-size: 25px;
+    margin: 30px 0;
+}
+
+.portrait-contact-button {
+    display: inline-block;
+    padding: 15px 30px;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    transition: 0.3s ease;
+}
+
+.portrait-contact-button:hover {
+    background: #ffffff;
+    color: #111111;
+}
+
+@media (max-width: 700px) {
+    .portrait-feature {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    .portrait-feature-image img {
+        height: 420px;
+    }
+}
+</style>
+
   <div class="container">
 
     <div class="section-heading reveal">
