@@ -94,6 +94,83 @@
 <!-- Photo Gallery -->
 <section class="section">
 
+<section class="photo-feature">
+    <div class="photo-feature-image">
+        <img src="../images/aviation-inquiry.jpg"
+             alt="Aviation photography by IM Visuals in Wisconsin">
+    </div>
+
+    <div class="photo-feature-content">
+        <p class="photo-eyebrow">IM VISUALS / AVIATION</p>
+
+        <h2>This Is My Work</h2>
+
+        <p>
+            Exploring aircraft, movement, and the atmosphere
+            of aviation through thoughtful photographic compositions.
+        </p>
+
+        <p class="photo-price">Inquire for Pricing</p>
+
+        <a href="../contact.html" class="photo-contact-button">
+            Contact for More
+        </a>
+    </div>
+</section>
+
+<style>
+.photo-feature {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:50px;
+    max-width:1100px;
+    margin:80px auto;
+    padding:30px;
+    color:#fff;
+}
+.photo-feature-image img {
+    width:100%;
+    height:520px;
+    object-fit:cover;
+    display:block;
+}
+.photo-feature-content h2 {
+    font-size:clamp(32px,5vw,54px);
+    font-weight:400;
+}
+.photo-feature-content p {
+    color:#b5b5b5;
+    line-height:1.8;
+}
+.photo-eyebrow {
+    font-size:11px;
+    letter-spacing:3px;
+}
+.photo-price {
+    font-size:24px;
+    margin:30px 0;
+}
+.photo-contact-button {
+    display:inline-block;
+    padding:15px 30px;
+    border:1px solid #fff;
+    color:#fff;
+    text-decoration:none;
+    letter-spacing:1.5px;
+    font-size:12px;
+    transition:.3s;
+}
+.photo-contact-button:hover {
+    background:#fff;
+    color:#111;
+}
+@media(max-width:700px) {
+    .photo-feature {grid-template-columns:1fr;gap:25px;padding:20px;}
+    .photo-feature-image img {height:420px;}
+}
+</style>
+
   <div class="container">
 
     <div class="section-heading reveal">
